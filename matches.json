@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T01:17:41+00:00",
+  "updated": "2026-11-29T08:54:48+00:00",
   "matches": [
     {
       "matchId": "5772238",
@@ -469,21 +469,22 @@
       "team": "Los Angeles FC",
       "playerId": "1276686",
       "track": "utland",
-      "league": "Major League Soccer Playoff",
+      "league": "MLS",
       "matchDate": "2026-11-29",
-      "kickoff": "02:30",
-      "home": "LAFC",
+      "home": "Los Angeles FC",
       "away": "St. Louis City",
-      "scoreHome": null,
-      "scoreAway": null,
-      "status": "Kommande",
-      "rating": null,
-      "mins": null,
-      "goals": null,
-      "ass": null,
-      "passes": null,
-      "chances": null,
-      "matchUrl": "https://www.fotmob.com/matches/los-angeles-fc-vs-st-louis-city/xm2qlfzm#6580844"
+      "scoreHome": 4,
+      "scoreAway": 1,
+      "status": "Slut",
+      "rating": 8.7,
+      "mins": 88,
+      "goals": 1,
+      "ass": 0,
+      "passes": "20/24",
+      "chances": 2,
+      "matchUrl": "https://www.fotmob.com/matches/los-angeles-fc-vs-st-louis-city/xm2qlfzm#6580844",
+      "shotsTarget": 2,
+      "touches": 44
     },
     {
       "matchId": "5888119",
@@ -839,7 +840,7 @@
       "mins": 90,
       "goals": 0,
       "ass": 0,
-      "passes": "21/29",
+      "passes": "21/28",
       "chances": 0,
       "matchUrl": "https://www.fotmob.com/matches/oh-leuven-vs-kortrijk/vuytr#5811821",
       "touches": 47
@@ -928,10 +929,11 @@
       "mins": 61,
       "goals": 0,
       "ass": 0,
-      "passes": "0/0",
-      "chances": 0,
+      "passes": "20/24",
+      "chances": 2,
       "matchUrl": "https://www.fotmob.com/matches/los-angeles-fc-vs-st-louis-city/xm2qlfzm#6580840",
-      "touches": 0
+      "shotsTarget": 2,
+      "touches": 44
     },
     {
       "matchId": "5853558",
