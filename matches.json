@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T22:37:36+00:00",
+  "updated": "2026-12-01T11:53:36+00:00",
   "matches": [
     {
       "matchId": "5868159",
@@ -746,11 +746,9 @@
       "mins": 88,
       "goals": 1,
       "ass": 0,
-      "passes": "20/24",
-      "chances": 2,
-      "matchUrl": "https://www.fotmob.com/matches/los-angeles-fc-vs-st-louis-city/xm2qlfzm#6580844",
-      "shotsTarget": 2,
-      "touches": 44
+      "passes": null,
+      "chances": null,
+      "matchUrl": "https://www.fotmob.com/matches/los-angeles-fc-vs-st-louis-city/xm2qlfzm#6580844"
     },
     {
       "matchId": "1000017793",
@@ -813,10 +811,11 @@
       "mins": 13,
       "goals": 0,
       "ass": 0,
-      "passes": "23/25",
+      "passes": "28/29",
       "chances": 1,
       "matchUrl": "https://www.fotmob.com/matches/fredericia-vs-hobro/2su8uw#5764477",
-      "touches": 27
+      "bigChances": 1,
+      "touches": 31
     },
     {
       "matchId": "5888119",
@@ -1267,50 +1266,6 @@
       "matchUrl": "https://www.fotmob.com/matches/los-angeles-fc-vs-st-louis-city/xm2qlfzm#6580840",
       "shotsTarget": 2,
       "touches": 44
-    },
-    {
-      "matchId": "5975452",
-      "player": "Kristopher Da Graça",
-      "team": "Krasava Ypsonas FC",
-      "playerId": "759565",
-      "track": "utland",
-      "league": "1. Division",
-      "matchDate": "2026-11-23",
-      "home": "Krasava Ypsonas FC",
-      "away": "Anorthosis",
-      "scoreHome": 1,
-      "scoreAway": 2,
-      "status": "Slut",
-      "rating": null,
-      "mins": 90,
-      "goals": 0,
-      "ass": 0,
-      "passes": null,
-      "chances": null,
-      "matchUrl": "https://www.fotmob.com/matches/anorthosis-vs-krasava-ypsonas-fc/7gp3idar#5975452"
-    },
-    {
-      "matchId": "5943295",
-      "player": "Benjamin Mbunga Kimpioka",
-      "team": "Asteras Tripolis",
-      "playerId": "961305",
-      "track": "utland",
-      "league": "Super League 1",
-      "matchDate": "2026-11-23",
-      "home": "Asteras Tripolis",
-      "away": "Aris Thessaloniki",
-      "scoreHome": 0,
-      "scoreAway": 1,
-      "status": "Slut",
-      "rating": 6.0,
-      "mins": 77,
-      "goals": 0,
-      "ass": 0,
-      "passes": "8/12",
-      "chances": 0,
-      "matchUrl": "https://www.fotmob.com/matches/aris-thessaloniki-vs-asteras-tripolis/1tccefm#5943295",
-      "shotsTarget": 1,
-      "touches": 24
     }
   ],
   "players": {}
