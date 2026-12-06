@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T00:06:19+00:00",
+  "updated": "2026-12-06T07:34:24+00:00",
   "matches": [
     {
       "matchId": "5853580",
@@ -672,9 +672,10 @@
       "kickoff": "01:30",
       "home": "New England",
       "away": "Columbus",
-      "scoreHome": null,
-      "scoreAway": null,
-      "status": "Kommande",
+      "scoreHome": 2,
+      "scoreAway": 1,
+      "status": "Slut",
+      "teamOnly": true,
       "rating": null,
       "mins": null,
       "goals": null,
