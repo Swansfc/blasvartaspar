@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T21:00:29+00:00",
+  "updated": "2026-12-10T09:39:31+00:00",
   "matches": [
     {
       "matchId": "5996790",
@@ -496,9 +496,10 @@
       "kickoff": "21:00",
       "home": "Southampton",
       "away": "Burnley",
-      "scoreHome": 0,
-      "scoreAway": 0,
-      "status": "Pågår",
+      "scoreHome": 1,
+      "scoreAway": 1,
+      "status": "Slut",
+      "teamOnly": true,
       "rating": null,
       "mins": null,
       "goals": null,
@@ -751,7 +752,7 @@
       "mins": 90,
       "goals": 0,
       "ass": 0,
-      "passes": "53/60",
+      "passes": "53/59",
       "chances": 0,
       "matchUrl": "https://www.fotmob.com/matches/st-pauli-vs-fc-heidenheim/2fvpjs2#5881751",
       "shotsTarget": 0,
@@ -814,7 +815,7 @@
       "scoreHome": 0,
       "scoreAway": 5,
       "status": "Slut",
-      "rating": 5.3,
+      "rating": 5.9,
       "mins": 90,
       "goals": 0,
       "ass": 0,
@@ -1118,27 +1119,6 @@
       "passes": null,
       "chances": null,
       "matchUrl": "https://www.fotmob.com/matches/nea-salamis-vs-krasava-ypsonas-fc/7hv4h234#5975467"
-    },
-    {
-      "matchId": "6176261",
-      "player": "Benjamin Mbunga Kimpioka",
-      "team": "Asteras Tripolis",
-      "playerId": "961305",
-      "track": "utland",
-      "league": "Greece Cup",
-      "matchDate": "2026-12-02",
-      "home": "AEK Athens",
-      "away": "Asteras Tripolis",
-      "scoreHome": 1,
-      "scoreAway": 0,
-      "status": "Slut (bänken)",
-      "rating": null,
-      "mins": 0,
-      "goals": 0,
-      "ass": 0,
-      "passes": null,
-      "chances": null,
-      "matchUrl": "https://www.fotmob.com/matches/aek-athens-vs-asteras-tripolis/1ttiuk4#6176261"
     }
   ],
   "players": {}
