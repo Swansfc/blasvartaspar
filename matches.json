@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T05:09:31+00:00",
+  "updated": "2026-12-16T01:13:35+00:00",
   "matches": [
     {
       "matchId": "5975488",
@@ -386,9 +386,10 @@
       "kickoff": "21:00",
       "home": "Cartagena",
       "away": "Sevilla",
-      "scoreHome": null,
-      "scoreAway": null,
-      "status": "Kommande",
+      "scoreHome": 1,
+      "scoreAway": 1,
+      "status": "Slut",
+      "teamOnly": true,
       "rating": null,
       "mins": null,
       "goals": null,
@@ -408,9 +409,10 @@
       "kickoff": "13:00",
       "home": "Prachuap FC",
       "away": "Nakhon Phanom United",
-      "scoreHome": null,
-      "scoreAway": null,
-      "status": "Kommande",
+      "scoreHome": 14,
+      "scoreAway": 0,
+      "status": "Slut",
+      "teamOnly": true,
       "rating": null,
       "mins": null,
       "goals": null,
@@ -508,7 +510,7 @@
       "passes": "46/54",
       "chances": 0,
       "matchUrl": "https://www.fotmob.com/matches/st-pauli-vs-vfl-osnabruck/2noimj#5881761",
-      "touches": 72
+      "touches": 71
     },
     {
       "matchId": "5853580",
@@ -867,29 +869,6 @@
       "passes": null,
       "chances": null,
       "matchUrl": "https://www.fotmob.com/matches/zamalek-sc-vs-al-masry-sc/7myz64o#5996778"
-    },
-    {
-      "matchId": "5836987",
-      "player": "Yousef Salech",
-      "team": "Cardiff City",
-      "playerId": "1183360",
-      "track": "utland",
-      "league": "Championship",
-      "matchDate": "2026-12-08",
-      "home": "West Bromwich Albion",
-      "away": "Cardiff City",
-      "scoreHome": 1,
-      "scoreAway": 1,
-      "status": "Slut",
-      "rating": 7.6,
-      "mins": 90,
-      "goals": 0,
-      "ass": 1,
-      "passes": "12/14",
-      "chances": 3,
-      "matchUrl": "https://www.fotmob.com/matches/cardiff-city-vs-west-bromwich-albion/2e2lid#5836987",
-      "shotsTarget": 0,
-      "touches": 32
     }
   ],
   "players": {}
