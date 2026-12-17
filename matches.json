@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-17T09:52:42+00:00",
+  "updated": "2026-12-17T16:37:15+00:00",
   "matches": [
+    {
+      "matchId": "6028658",
+      "player": "André Alsanati",
+      "team": "Al-Mosul",
+      "playerId": "1022484",
+      "track": "utland",
+      "league": "Stars League",
+      "matchDate": "2026-12-24",
+      "kickoff": "14:00",
+      "home": "Al Kahrabaa",
+      "away": "Al-Mosul",
+      "scoreHome": null,
+      "scoreAway": null,
+      "status": "Kommande",
+      "rating": null,
+      "mins": null,
+      "goals": null,
+      "ass": null,
+      "passes": null,
+      "chances": null,
+      "matchUrl": "https://www.fotmob.com/matches/al-kahrabaa-vs-al-mosul/ncgooc7y#6028658"
+    },
     {
       "matchId": "5996796",
       "player": "Moustafa Zeidan",
@@ -869,29 +891,6 @@
       "passes": null,
       "chances": null,
       "matchUrl": "https://www.fotmob.com/matches/sevilla-vs-elche/2unzl1#5868164"
-    },
-    {
-      "matchId": "6028652",
-      "player": "André Alsanati",
-      "team": "Al-Mosul",
-      "playerId": "1022484",
-      "track": "utland",
-      "league": "Stars League",
-      "matchDate": "2026-12-10",
-      "kickoff": "13:00",
-      "home": "Al-Mosul",
-      "away": "Ghaz Al-Shamal SC",
-      "scoreHome": 0,
-      "scoreAway": 0,
-      "status": "Slut",
-      "teamOnly": true,
-      "rating": null,
-      "mins": null,
-      "goals": null,
-      "ass": null,
-      "passes": null,
-      "chances": null,
-      "matchUrl": "https://www.fotmob.com/matches/al-mosul-vs-ghaz-al-shamal-sc/2rdrc86un#6028652"
     }
   ],
   "players": {}
