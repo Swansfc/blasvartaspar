@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T22:49:57+00:00",
+  "updated": "2026-12-19T02:13:08+00:00",
   "matches": [
     {
       "matchId": "5944243",
@@ -892,27 +892,6 @@
       "chances": 0,
       "matchUrl": "https://www.fotmob.com/matches/levadiakos-vs-asteras-tripolis/1nyb3go#5943321",
       "touches": 15
-    },
-    {
-      "matchId": "5868164",
-      "player": "Robbie Ure",
-      "team": "Sevilla",
-      "playerId": "1399218",
-      "track": "utland",
-      "league": "LaLiga",
-      "matchDate": "2026-12-11",
-      "home": "Elche",
-      "away": "Sevilla",
-      "scoreHome": 0,
-      "scoreAway": 0,
-      "status": "Slut (bänken)",
-      "rating": null,
-      "mins": 0,
-      "goals": 0,
-      "ass": 0,
-      "passes": null,
-      "chances": null,
-      "matchUrl": "https://www.fotmob.com/matches/sevilla-vs-elche/2unzl1#5868164"
     }
   ],
   "players": {}
