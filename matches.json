@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T18:28:39+00:00",
+  "updated": "2026-12-19T22:10:57+00:00",
   "matches": [
     {
       "matchId": "5837020",
@@ -332,28 +332,6 @@
       "matchUrl": "https://www.fotmob.com/matches/aek-larnaca-vs-nea-salamis/27y5xw#5975484"
     },
     {
-      "matchId": "5943324",
-      "player": "Benjamin Mbunga Kimpioka",
-      "team": "Asteras Tripolis",
-      "playerId": "961305",
-      "track": "utland",
-      "league": "Super League",
-      "matchDate": "2026-12-19",
-      "kickoff": "18:30",
-      "home": "Asteras Tripolis",
-      "away": "PAOK Thessaloniki",
-      "scoreHome": 0,
-      "scoreAway": 1,
-      "status": "Pågår",
-      "rating": null,
-      "mins": null,
-      "goals": null,
-      "ass": null,
-      "passes": null,
-      "chances": null,
-      "matchUrl": "https://www.fotmob.com/matches/paok-thessaloniki-vs-asteras-tripolis/1twhyw0#5943324"
-    },
-    {
       "matchId": "5837008",
       "player": "Hjalmar Ekdal",
       "team": "Burnley",
@@ -435,7 +413,7 @@
       "scoreHome": 1,
       "scoreAway": 4,
       "status": "Slut",
-      "rating": 8.0,
+      "rating": 7.9,
       "mins": 90,
       "goals": 1,
       "ass": 0,
@@ -443,7 +421,7 @@
       "chances": 1,
       "matchUrl": "https://www.fotmob.com/matches/cardiff-city-vs-bristol-city/2bqm9d#5837007",
       "shotsTarget": 2,
-      "touches": 20
+      "touches": 21
     },
     {
       "matchId": "5868179",
@@ -511,6 +489,29 @@
       "chances": 0,
       "matchUrl": "https://www.fotmob.com/matches/uthai-thani-fc-vs-prachuap-fc/8dz4kgky#1000017816",
       "touches": 41
+    },
+    {
+      "matchId": "5943324",
+      "player": "Benjamin Mbunga Kimpioka",
+      "team": "Asteras Tripolis",
+      "playerId": "961305",
+      "track": "utland",
+      "league": "Super League 1",
+      "matchDate": "2026-12-19",
+      "home": "Asteras Tripolis",
+      "away": "PAOK Thessaloniki",
+      "scoreHome": 1,
+      "scoreAway": 2,
+      "status": "Slut",
+      "rating": null,
+      "mins": 9,
+      "goals": 1,
+      "ass": 0,
+      "passes": "2/2",
+      "chances": 0,
+      "matchUrl": "https://www.fotmob.com/matches/paok-thessaloniki-vs-asteras-tripolis/1twhyw0#5943324",
+      "shotsTarget": 1,
+      "touches": 6
     },
     {
       "matchId": "5996790",
