@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T06:22:00+00:00",
+  "updated": "2026-12-20T13:21:29+00:00",
   "matches": [
     {
       "matchId": "5837020",
@@ -320,9 +320,9 @@
       "kickoff": "14:00",
       "home": "AEK Larnaca",
       "away": "Nea Salamis",
-      "scoreHome": null,
-      "scoreAway": null,
-      "status": "Kommande",
+      "scoreHome": 1,
+      "scoreAway": 0,
+      "status": "Pågår",
       "rating": null,
       "mins": null,
       "goals": null,
@@ -673,29 +673,6 @@
       "passes": null,
       "chances": null,
       "matchUrl": "https://www.fotmob.com/matches/fc-groningen-vs-feyenoord/2yg5rp#5781839"
-    },
-    {
-      "matchId": "5888137",
-      "player": "Jakob Tånnander",
-      "team": "Farense",
-      "playerId": "1000835",
-      "track": "utland",
-      "league": "Liga Portugal 2",
-      "matchDate": "2026-12-13",
-      "kickoff": "12:00",
-      "home": "Farense",
-      "away": "Amarante FC",
-      "scoreHome": 0,
-      "scoreAway": 2,
-      "status": "Slut",
-      "teamOnly": true,
-      "rating": null,
-      "mins": null,
-      "goals": null,
-      "ass": null,
-      "passes": null,
-      "chances": null,
-      "matchUrl": "https://www.fotmob.com/matches/farense-vs-amarante-fc/itf6dvm#5888137"
     },
     {
       "matchId": "5881761",
