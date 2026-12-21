@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T22:26:04+00:00",
+  "updated": "2026-12-21T02:07:10+00:00",
   "matches": [
     {
       "matchId": "5888155",
@@ -628,28 +628,6 @@
       "matchUrl": "https://www.fotmob.com/matches/sevilla-vs-cartagena/2cl94m#1000025099",
       "shotsTarget": 1,
       "touches": 24
-    },
-    {
-      "matchId": "5881761",
-      "player": "Marcus Mathisen",
-      "team": "St. Pauli",
-      "playerId": "639580",
-      "track": "utland",
-      "league": "2. Bundesliga",
-      "matchDate": "2026-12-13",
-      "home": "VfL Osnabrück",
-      "away": "St. Pauli",
-      "scoreHome": 0,
-      "scoreAway": 0,
-      "status": "Slut",
-      "rating": 7.6,
-      "mins": 90,
-      "goals": 0,
-      "ass": 0,
-      "passes": "46/54",
-      "chances": 0,
-      "matchUrl": "https://www.fotmob.com/matches/st-pauli-vs-vfl-osnabruck/2noimj#5881761",
-      "touches": 71
     }
   ],
   "players": {}
