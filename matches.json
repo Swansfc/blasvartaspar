@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T17:19:11+00:00",
+  "updated": "2026-12-23T22:58:53+00:00",
   "matches": [
     {
       "matchId": "5837030",
@@ -603,29 +603,6 @@
       "matchUrl": "https://www.fotmob.com/matches/paok-thessaloniki-vs-asteras-tripolis/1twhyw0#5943324",
       "shotsTarget": 1,
       "touches": 6
-    },
-    {
-      "matchId": "5996790",
-      "player": "Moustafa Zeidan",
-      "team": "Al Masry SC",
-      "playerId": "767777",
-      "track": "utland",
-      "league": "Premier League",
-      "matchDate": "2026-12-16",
-      "kickoff": "19:00",
-      "home": "Al Masry SC",
-      "away": "Ghazl Al Mahalla",
-      "scoreHome": 2,
-      "scoreAway": 2,
-      "status": "Slut",
-      "teamOnly": true,
-      "rating": null,
-      "mins": null,
-      "goals": null,
-      "ass": null,
-      "passes": null,
-      "chances": null,
-      "matchUrl": "https://www.fotmob.com/matches/ghazl-al-mahalla-vs-al-masry-sc/9ihpjpt#5996790"
     }
   ],
   "players": {}
