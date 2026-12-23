@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T22:00:18+00:00",
+  "updated": "2026-12-23T02:22:42+00:00",
   "matches": [
     {
       "matchId": "5837030",
@@ -669,29 +669,6 @@
       "passes": null,
       "chances": null,
       "matchUrl": "https://www.fotmob.com/matches/mamelodi-sundowns-fc-vs-paris-saint-germain/1pjhsk#6879857"
-    },
-    {
-      "matchId": "1000025099",
-      "player": "Robbie Ure",
-      "team": "Sevilla",
-      "playerId": "1399218",
-      "track": "utland",
-      "league": "Copa del Rey",
-      "matchDate": "2026-12-15",
-      "home": "Cartagena",
-      "away": "Sevilla",
-      "scoreHome": 1,
-      "scoreAway": 1,
-      "status": "Slut",
-      "rating": 7.0,
-      "mins": 72,
-      "goals": 0,
-      "ass": 0,
-      "passes": "13/17",
-      "chances": 4,
-      "matchUrl": "https://www.fotmob.com/matches/sevilla-vs-cartagena/2cl94m#1000025099",
-      "shotsTarget": 1,
-      "touches": 24
     }
   ],
   "players": {}
