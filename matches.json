@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T17:46:52+00:00",
+  "updated": "2026-12-24T22:57:00+00:00",
   "matches": [
     {
       "matchId": "5837030",
@@ -210,9 +210,10 @@
       "kickoff": "18:30",
       "home": "FC Dinamo City",
       "away": "KF Tirana",
-      "scoreHome": 0,
+      "scoreHome": 1,
       "scoreAway": 0,
-      "status": "Pågår",
+      "status": "Slut",
+      "teamOnly": true,
       "rating": null,
       "mins": null,
       "goals": null,
@@ -303,7 +304,7 @@
       "scoreHome": 0,
       "scoreAway": 3,
       "status": "Slut",
-      "rating": 7.5,
+      "rating": 7.6,
       "mins": 15,
       "goals": 1,
       "ass": 0,
@@ -311,7 +312,7 @@
       "chances": 0,
       "matchUrl": "https://www.fotmob.com/matches/ofi-crete-vs-asteras-tripolis/1smqide#6842732",
       "shotsTarget": 1,
-      "touches": 11
+      "touches": 12
     },
     {
       "matchId": "5975488",
