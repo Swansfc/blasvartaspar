@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-27T14:41:54+00:00",
+  "updated": "2026-12-27T19:49:07+00:00",
   "matches": [
+    {
+      "matchId": "6739520",
+      "player": "Jakob Tånnander",
+      "team": "Farense",
+      "playerId": "1000835",
+      "track": "utland",
+      "league": "Taca de Portugal",
+      "matchDate": "2027-01-03",
+      "kickoff": "16:30",
+      "home": "Farense",
+      "away": "Académica",
+      "scoreHome": null,
+      "scoreAway": null,
+      "status": "Kommande",
+      "rating": null,
+      "mins": null,
+      "goals": null,
+      "ass": null,
+      "passes": null,
+      "chances": null,
+      "matchUrl": "https://www.fotmob.com/matches/farense-vs-academica/26bej2#6739520"
+    },
     {
       "matchId": "5868190",
       "player": "Robbie Ure",
