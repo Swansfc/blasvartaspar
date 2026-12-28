@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-28T06:34:16+00:00",
+  "updated": "2026-12-28T17:51:06+00:00",
   "matches": [
+    {
+      "matchId": "5975493",
+      "player": "Kristopher Da Graça",
+      "team": "Krasava Ypsonas FC",
+      "playerId": "759565",
+      "track": "utland",
+      "league": "Cyprus League",
+      "matchDate": "2027-01-04",
+      "kickoff": "18:00",
+      "home": "Aris Limassol",
+      "away": "Krasava Ypsonas FC",
+      "scoreHome": null,
+      "scoreAway": null,
+      "status": "Kommande",
+      "rating": null,
+      "mins": null,
+      "goals": null,
+      "ass": null,
+      "passes": null,
+      "chances": null,
+      "matchUrl": "https://www.fotmob.com/matches/aris-limassol-vs-krasava-ypsonas-fc/7enrvj33#5975493"
+    },
     {
       "matchId": "6739520",
       "player": "Jakob Tånnander",
@@ -303,15 +325,15 @@
       "scoreHome": 0,
       "scoreAway": 1,
       "status": "Slut",
-      "rating": 6.6,
+      "rating": 6.4,
       "mins": 90,
       "goals": 0,
       "ass": 0,
-      "passes": "22/30",
+      "passes": "21/29",
       "chances": 0,
       "matchUrl": "https://www.fotmob.com/matches/kortrijk-vs-cercle-brugge/2ui216#5811849",
       "shotsTarget": 0,
-      "touches": 47
+      "touches": 46
     },
     {
       "matchId": "5944243",
