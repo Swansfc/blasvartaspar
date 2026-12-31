@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T10:57:08+00:00",
+  "updated": "2026-12-31T18:47:55+00:00",
   "matches": [
     {
       "matchId": "5996820",
@@ -405,52 +405,6 @@
       "matchUrl": "https://www.fotmob.com/matches/kortrijk-vs-cercle-brugge/2ui216#5811849",
       "shotsTarget": 0,
       "touches": 46
-    },
-    {
-      "matchId": "5944243",
-      "player": "Joseph Colley",
-      "team": "KF Tirana",
-      "playerId": "793909",
-      "track": "utland",
-      "league": "Kategoria Superiore",
-      "matchDate": "2026-12-24",
-      "kickoff": "18:30",
-      "home": "FC Dinamo City",
-      "away": "KF Tirana",
-      "scoreHome": 1,
-      "scoreAway": 0,
-      "status": "Slut",
-      "teamOnly": true,
-      "rating": null,
-      "mins": null,
-      "goals": null,
-      "ass": null,
-      "passes": null,
-      "chances": null,
-      "matchUrl": "https://www.fotmob.com/matches/fc-dinamo-city-vs-kf-tirana/3br5vd#5944243"
-    },
-    {
-      "matchId": "6028658",
-      "player": "André Alsanati",
-      "team": "Al-Mosul",
-      "playerId": "1022484",
-      "track": "utland",
-      "league": "Stars League",
-      "matchDate": "2026-12-24",
-      "kickoff": "14:00",
-      "home": "Al Kahrabaa",
-      "away": "Al-Mosul",
-      "scoreHome": 1,
-      "scoreAway": 0,
-      "status": "Slut",
-      "teamOnly": true,
-      "rating": null,
-      "mins": null,
-      "goals": null,
-      "ass": null,
-      "passes": null,
-      "chances": null,
-      "matchUrl": "https://www.fotmob.com/matches/al-kahrabaa-vs-al-mosul/ncgooc7y#6028658"
     }
   ],
   "players": {}
