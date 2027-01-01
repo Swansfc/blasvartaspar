@@ -1,6 +1,28 @@
 {
-  "updated": "2026-12-31T18:47:55+00:00",
+  "updated": "2027-01-01T00:37:09+00:00",
   "matches": [
+    {
+      "matchId": "1000026246",
+      "player": "Robbie Ure",
+      "team": "Sevilla",
+      "playerId": "1399218",
+      "track": "utland",
+      "league": "Copa del Rey",
+      "matchDate": "2027-01-07",
+      "kickoff": "20:00",
+      "home": "Tenerife",
+      "away": "Sevilla",
+      "scoreHome": null,
+      "scoreAway": null,
+      "status": "Kommande",
+      "rating": null,
+      "mins": null,
+      "goals": null,
+      "ass": null,
+      "passes": null,
+      "chances": null,
+      "matchUrl": "https://www.fotmob.com/matches/sevilla-vs-tenerife/2qa4v4#1000026246"
+    },
     {
       "matchId": "5996820",
       "player": "Moustafa Zeidan",
